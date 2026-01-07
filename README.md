@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🏏 CricPulse 2026 LIVE
 
-# Run and deploy your AI Studio app
+A modern, fast, and responsive cricket live-score web app built using *Vite + React + TypeScript*.  
+It shows real-time match status with a clean UI and smooth performance.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/15XjK0JPezjOw6p_ggloI9Q6ZmKKh3KKn
+## 🚀 Live Demo
 
-## Run Locally
+🔗 *Live Website:*  
+https://cricpulse2026livecom.netlify.app
 
-**Prerequisites:**  Node.js
+---
 
+## 🧩 Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- ⚡ Lightning-fast Vite setup
+- 🏏 Live cricket score UI
+- 🌍 Match teams & overs display
+- 🎯 Clean and responsive design
+- 🔐 Environment variables secured with .env
+- 📦 Production-ready build
+
+---
+
+## 🛠️ Tech Stack
+
+- *Frontend:* React + TypeScript
+- *Build Tool:* Vite
+- *Styling:* CSS / Utility-based styling
+- *Deployment:* Netlify
+
+---
+
+## 📂 Project Setup (Local)
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/drnarayanbamania-del/CRICPULSE2026LIVE.git
